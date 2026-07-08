@@ -1,0 +1,20 @@
+[project]
+name = "giobs"
+version = "0.1.0"
+description = "Giobs - Assistente virtuale HR per Work&Work Srl"
+authors = [
+    {name = "Work&Work Srl"}
+]
+readme = "README.md"
+requires-python = "<3.14.0,>=3.10"
+dependencies = [
+    "chainlit (>=2.11.1,<3.0.0)",
+    "openai (>=1.60.2,<2.0.0)",
+    "resend (>=2.6.0,<3.0.0)",
+    "python-dotenv (>=1.0.1,<2.0.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
